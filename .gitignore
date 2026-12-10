@@ -1,0 +1,17 @@
+# OpenFaaS generated directories and secrets
+template/
+build/
+.secrets
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.tox/
+.venv/
+venv/
+
+# OS / Edito
+.DS_Store
+Thumbs.db
